@@ -672,19 +672,4 @@ In adherence to ethical software engineering and academic integrity, the followi
 - **[FastAPI](https://fastapi.tiangolo.com/) & [Pydantic](https://docs.pydantic.dev/):** High-performance asynchronous API infrastructure and data validation.
 - **[Lucide](https://lucide.dev/):** Modern, clean visual iconography.
 
----
 
-## 18. Contact & Maintainer
-
-**Pratik S Kanoj**  
-*Lead Architect & Full-Stack / Geospatial Engineer*  
-
-- **GitHub Profile:** [@PRATIKSK7](https://github.com/PRATIKSK7)
-- **GitHub Repository:** [https://github.com/PRATIKSK7/LIVORA-AI](https://github.com/PRATIKSK7/LIVORA-AI)
-- **LinkedIn:** [https://linkedin.com/in/pratik-s-kanoj-a81432300/](https://linkedin.com/in/pratik-s-kanoj-a81432300/)
-
----
-
-<div align="center">
-  <sub>LIVORA AI — Engineered for rigorous, transparent, and explainable urban livability evaluation.</sub>
-</div>
