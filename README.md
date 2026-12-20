@@ -45,7 +45,7 @@
 15. [Strategic Future Roadmap](#15-strategic-future-roadmap)
 16. [Academic & Project Information](#16-academic-project-information)
 17. [Credits & Acknowledgements](#17-credits-acknowledgements)
-18. [Contact & Maintainer](#18-contact-maintainer)
+
 
 ---
 
